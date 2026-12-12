@@ -101,6 +101,19 @@ pub mod kora_toplevel_identity {
     }
 }
 
+pub mod xdg_pip {
+    //! Picture-in-picture surfaces: a video player floating above every window. A vendored
+    //! copy of wayland-protocols' staging proposal (merge request 132), until it lands there.
+
+    #[allow(missing_docs)]
+    pub mod v1 {
+        wayland_protocol!(
+            "./unstable/xdg-pip-v1.xml",
+            [wayland_protocols::xdg::shell]
+        );
+    }
+}
+
 pub mod toplevel_management {
     //! Modify state toplevel surfaces.
 
